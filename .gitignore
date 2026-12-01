@@ -1,0 +1,7 @@
+node_modules/
+dist/
+build-output.txt
+build.bat
+dev.bat
+.DS_Store
+*.log
